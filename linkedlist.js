@@ -77,4 +77,16 @@ class LinkedList {
         }
         return false;
     }
+
+    findIndex(value) {
+        let current = this._head;
+        let index = 0;
+
+        while (current) {
+            if (current.value === value) return index;
+            current = current.nextNode;
+            index++;
+        }
+        return -1;
+    }
 }
