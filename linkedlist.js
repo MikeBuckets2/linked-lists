@@ -36,4 +36,14 @@ class LinkedList {
     head() {
         return this._head?.value;
     }
+
+    tail() {
+        if (!this._head) return undefined;
+
+        let current = this._head;
+        while (current.nextNode) {
+            current = current.nextNode;
+        }
+        return current.value;
+    }
 }
