@@ -89,4 +89,17 @@ class LinkedList {
         }
         return -1;
     }
+
+    toString() {
+        if (!this._head) return '';
+
+        let result = '';
+        let current = this._head;
+
+        while (current) {
+            result += `( ${current.value} ) -> `;
+            current = current.nextNode;
+        }
+        return result + 'null';
+    }
 }
