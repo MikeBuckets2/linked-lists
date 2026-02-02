@@ -1,3 +1,5 @@
+import Node from './node.js';
+
 class LinkedList {
     constructor() {
         this._head = null;
@@ -103,3 +105,5 @@ class LinkedList {
         return result + 'null';
     }
 }
+
+export default LinkedList;
