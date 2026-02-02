@@ -46,4 +46,18 @@ class LinkedList {
         }
         return current.value;
     }
+
+    at(index) {
+        if (index < 0) return undefined;
+
+        let current = this._head;
+        let i = 0;
+
+        while (current) {
+            if (i === index) return current.value;
+            current = current.nextNode;
+            i++;
+        }
+        return undefined;
+    }
 }
