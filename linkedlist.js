@@ -21,4 +21,15 @@ class LinkedList {
     prepend(value) {
         this._head = new Node(value, this._head);
     }
+
+    size() {
+        let count = 0;
+        let current = this._head;
+
+        while(current) {
+            count++;
+            current = current.nextNode;
+        }
+        return count;
+    }
 }
