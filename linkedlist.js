@@ -32,4 +32,8 @@ class LinkedList {
         }
         return count;
     }
+
+    head() {
+        return this._head?.value;
+    }
 }
